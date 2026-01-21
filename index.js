@@ -1,6 +1,9 @@
 function saludar(nombre) {
     console.log(`hola {saludar}`)
 }
-function sumar (a,b){
+function sumargi (a,b){
     return (a + b)
+}
+function multiplicar(a,b){
+    return a*b
 }
