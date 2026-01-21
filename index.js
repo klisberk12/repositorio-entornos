@@ -1,5 +1,5 @@
 function saludar(nombre) {
-    console.log(`hola {saludar}`)
+    console.log(`!Hola, ${nombre.toUppercase()}!`)
 }
 function sumargi (a,b){
     return (a + b)
